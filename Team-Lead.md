@@ -6,7 +6,7 @@ Vandaag kregen de eerstejaars een college over media-query's. Omdat dit nog nieu
 Ik zag hierna dat een ander groepje met weinig ervaring een carousel wou maken voor hun [squadpage](https://github.com/Annevd/your-tribe-team-canvas/wiki). Ik heb zelf een carousel moeten maken voor een ander project en ik kan dus uit ervaring zeggen dat het redelijk moeilijk is. Ik heb ze dus geadviseerd iets anders te doen.
 
 ## 20/9
-De eerstejaars kregen vandaag les over documenteren en kampvuursessies. Ik ging de groepjes langs om mensen te helpen. Ik hielp een student met zijn testfase door hem [issues](https://github.com/RubenErhardt/your-tribe-squad-page/issues) te geven op zijn squadpage website. 
+De eerstejaars kregen vandaag les over documenteren en kampvuursessies. Ik ging de groepjes langs om mensen te helpen. Ik hielp een student met zijn testfase door hem [issues](https://github.com/RubenErhardt/your-tribe-squad-page/issues) te geven op zijn squadpage website. Ik wees hem er op dat het belangrijk is dat hij zijn ontwerpkeuzes kon beargumenteren.
 
 Daarna hielp ik een andere student door [classes](https://github.com/Ryank2004/your-tribe-profile-card/blob/main/index.html#L28C20-L28C20) aan te maken voor hem zodat hij zijn profile-card tekst kon wijzigen.
 
