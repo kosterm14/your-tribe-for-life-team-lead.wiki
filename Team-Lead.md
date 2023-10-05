@@ -15,3 +15,15 @@ Ik hielp daarna iemand zijn foto's te resizen in [zijn wiki](https://github.com/
 Ik hielp een [andere student](https://github.com/rileyesther/your-tribe-squad-page) met haar ontwerp van een deck speelkaarten te realiseren. Ik zorgde ervoor dat alle elementen goed stonden.
 
 Ik probeerde [een student](https://github.com/Naddybs/your-tribe-squad-page) te helpen met haar flexbox. Na lang proberen lukte dit uiteindelijk niet dus ik heb maar om hulp gevraagd van een docent om haar tijd niet verder te verspillen. Wel wees ik haar erop dat er een [goede guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/) is voor flexbox en dat ze zelfs grids kon gebruiken voor dit in plaats van flexbox.
+
+## 27/09
+Vandaag heb ik meegedaan met de schetsoefeningen van de eerstejaars. We schetsten meerdere voorwerpen en buttons in verschillende states. De eerstejaars moesten daarna hun user stories uitschetsen. Ik heb de schetsen van een [groepje studenten](https://github.com/SamaraFellaDina/the-client-website) wat feedback gegeven. 
+
+Een student kon niet op meer ideeën komen voor haar schetsen. Ik gaf haar toen het advies schetsen te maken voor de ontwerpen die ze al had, met andere een vormgeving in plaats van een heel nieuw design. Zo kon ze haar ontwerp houden en mogelijk verbeteren.
+
+## 04/10
+De eerstejaars waren vandaag bezig met het afmaken van opdrachten. Ik liep rond en hielp een aantal studenten met hun werk. Ik hielp een student met zijn grid opdracht door hem te verwijzen naar mijn oude code om als inspiratie te kunnen gebruiken. Hiermee heeft hij zijn probleem [op kunnen lossen](https://github.com/OniWithTheHoodie/layout-in-css/blob/main/src/advanced/advanced-layout-2.html).
+
+Ik hielp iemand anders met haar flexbox probleem. Ze wou een element centreren maar dit lukte haar niet met `justify-content: center`. Ik gaf haar een tip om met inspecteer element te werken omdat dit, naar mijn mening, werken met flexbox makkelijker maakt. We kwamen er toen achter dat ze [`align-items: center`](https://github.com/Annevd/the-client-website/blob/main/styles/styles.css#L95C4-L95C4) nodig had. Ik gaf haar daarna de tip haar code te formateren door de Visual Studio Code shortcut SHIFT+ALT+F te gebruiken.
+
+Ik heb de CSS van een groepje studenten bekeken en hier [issues](https://github.com/Daan645/b-rain/issues) voor geschreven. Ook gaf ik ze een design idee door regen te gebruiken op hun website omdat het b-rain heeft maar nu helemaal niks met regen te maken heeft.
