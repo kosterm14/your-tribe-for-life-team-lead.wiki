@@ -1,4 +1,4 @@
-Ik begeleid met mijn groepje op woensdagen de eerstejaars. Hieronder is een rapportage van elke dag te lezen.
+Ik begeleid met mijn groepje op woensdagen squad D van de eerstejaars. Hieronder is een rapportage van elke dag te lezen.
 
 ## 13/09
 Vandaag kregen de eerstejaars een college over media-query's. Omdat dit nog nieuw voor ze is hadden ze daar een beetje moeite mee. Ik heb een groepje geholpen met hun media-querys om zo hun grids responsive te maken. Deze code is [hier](https://github.com/yujing-student/your-tribe-squad-page/commit/82aae022535ebdb06fb6bccabb6f74ac74fdbfed) te vinden.
