@@ -27,3 +27,8 @@ De eerstejaars waren vandaag bezig met het afmaken van opdrachten. Ik liep rond 
 Ik hielp iemand anders met haar flexbox probleem. Ze wou een element centreren maar dit lukte haar niet met `justify-content: center`. Ik gaf haar een tip om met inspecteer element te werken omdat dit, naar mijn mening, werken met flexbox makkelijker maakt. We kwamen er toen achter dat ze [`align-items: center`](https://github.com/Annevd/the-client-website/blob/main/styles/styles.css#L95C4-L95C4) nodig had. Ik gaf haar daarna de tip haar code te formateren door de Visual Studio Code shortcut SHIFT+ALT+F te gebruiken.
 
 Ik heb de CSS van een groepje studenten bekeken en hier [issues](https://github.com/Daan645/b-rain/issues) voor geschreven. Ook gaf ik ze een design idee door regen te gebruiken op hun website omdat het b-rain heeft maar nu helemaal niks met regen te maken heeft.
+
+## 11/10
+Ik heb een student vandaag geholpen die het niet lukte om haar afbeeldingen op te laden op haar website. Dit kwam doordat haar mappenstructuur niet klopte en ik heb dit samen met Ivar voor haar gefixt. Ook hebben we de [verwijzingen](https://github.com/pommelienn/the-client-website/blob/main/index.html#L145C13-L166) van de images gefixt. Hierna zag ze de images nog steeds niet goed op haar website, zelfs nadat ze haar pagina refreshde dus ik leerde haar dat je een hard refresh kan doen met `CTRL+SHIFT+R`. Hierna was het wel goed.
+
+Ik heb daarna een student geholpen met het maken van een [pop-up](https://github.com/Annevd/the-client-website#groot-scherm-popup) voor haar website. Ik heb de Javascript code voor haar geschreven. Ook heb ik de media query's geschreven zodat de pop-up werkt op alle [scherm formaten](https://github.com/Annevd/the-client-website#klein-scherm-popup).
