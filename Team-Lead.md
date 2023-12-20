@@ -34,7 +34,10 @@ Ik heb een student vandaag geholpen die het niet lukte om haar afbeeldingen op t
 Ik heb daarna een student geholpen met het maken van een [pop-up](https://github.com/Annevd/the-client-website#groot-scherm-popup) voor haar website. Ik heb de Javascript code voor haar geschreven. Ook heb ik de media query's geschreven zodat de pop-up werkt op alle [scherm formaten](https://github.com/Annevd/the-client-website#klein-scherm-popup).
 
 ## 06/12
-Misah geholpen
+Ik heb vandaag [een student](https://github.com/MisahSaid) geholpen met het maken van een breakdown schets voor haar website. Ook hielpen we haar met het bedenken van een interactie. Ze wou iets nieuws op haar website met javascript maken we hielpen haar hierna met haar javascript. Dit heeft ze allemaal gedocumenteerd in [haar wiki](https://github.com/MisahSaid/fix-the-flow-interactive-website/wiki/4.-Integreren--%F0%9F%93%8C#javascript-)
+
+## 08/12
+Ik heb vandaag een code/design review gehad met wat eerstejaars waarin we keken naar elkaars websites en hier feedback op gaven. Ik heb hier [issues op mijn pagina](https://github.com/kosterm14/back-to-static-creative-coding/issues) van gekregen en ook heb ik wat [issues aan hun gegeven](https://github.com/lisagjh/fix-the-flow-interactive-website/issues/6).
 
 ## Reflectie
 Ik heb gereflecteerd op hoe ik de teamlead heb gedaan aan de hand van de [Do's and Dont's](https://icthva.sharepoint.com/sites/FDMCI_EDU_CMD_FDND_2324/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FFDMCI%5FEDU%5FCMD%5FFDND%5F2324%2FGedeelde%20documenten%2FSprint%2013%20%2D%20Your%20Tribe%20for%20Life%2FTeamlead%20rol%2Epdf&parent=%2Fsites%2FFDMCI%5FEDU%5FCMD%5FFDND%5F2324%2FGedeelde%20documenten%2FSprint%2013%20%2D%20Your%20Tribe%20for%20Life).
