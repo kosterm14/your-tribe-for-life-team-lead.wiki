@@ -94,9 +94,11 @@ studenten verstikken.
 Dit had ik wel beter kunnen doen. Ik wachtte meestal tot de eerstejaars naar mij toe kwamen met problemen, ik kwam niet vaak naar ze toe. Wel zat ik dichtbij ze of naast ze zodat ze makkelijk naar me toe konden komen.
 
 > Niet op 1 persoon focussen.
+
 Zoals eerder aangegeven zat ik lang bij dezelfde studenten, ik had er moeite mee om niet op dezelfde studenten te blijven focussen en kon daarom niet veel studenten helpen per dag.
 
 > Niet afdwalen (dus geen filosofie tijdens het programmeren)
+
 Ik heb naar mijn mening niet echt moeite gehad met afdwalen en bleef on topic.
 
 > Blijf bij de vraag, los niet meteen alles op (oh wacht ik zet al je tabs even
