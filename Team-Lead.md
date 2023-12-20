@@ -108,6 +108,7 @@ Ik had er wel moeite mee om niet alles meteen voor ze te doen. Ik moet meer help
 > Jaag ze niet op!
 
 Ik heb mijn tijd genomen om de studenten te helpen en heb ze dus dezelfde tijd teruggegeven.
+
 > Laat je niet gebruiken om hun project te maken!
 
 Ik heb gewoon proberen te fixen wat hun niet lukte, ik heb niet hele projecten of meer dan nodig gedaan.
