@@ -34,6 +34,8 @@ Ik heb een student vandaag geholpen die het niet lukte om haar afbeeldingen op t
 Ik heb daarna een student geholpen met het maken van een [pop-up](https://github.com/Annevd/the-client-website#groot-scherm-popup) voor haar website. Ik heb de Javascript code voor haar geschreven. Ook heb ik de media query's geschreven zodat de pop-up werkt op alle [scherm formaten](https://github.com/Annevd/the-client-website#klein-scherm-popup).
 
 ## Reflectie
+Ik heb gereflecteerd op hoe ik de teamlead heb gedaan aan de hand van de [Do's and Dont's](https://icthva.sharepoint.com/sites/FDMCI_EDU_CMD_FDND_2324/Gedeelde%20documenten/Forms/AllItems.aspx?id=%2Fsites%2FFDMCI%5FEDU%5FCMD%5FFDND%5F2324%2FGedeelde%20documenten%2FSprint%2013%20%2D%20Your%20Tribe%20for%20Life%2FTeamlead%20rol%2Epdf&parent=%2Fsites%2FFDMCI%5FEDU%5FCMD%5FFDND%5F2324%2FGedeelde%20documenten%2FSprint%2013%20%2D%20Your%20Tribe%20for%20Life).
+
 ### Do's
 > Constructief feedback geven, niet afkraken maar opbouwend, bronnen
 aanreiken. Feedback is een cadeautje!
