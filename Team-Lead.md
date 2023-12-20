@@ -37,24 +37,81 @@ Ik heb daarna een student geholpen met het maken van een [pop-up](https://github
 ### Do's
 > Constructief feedback geven, niet afkraken maar opbouwend, bronnen
 aanreiken. Feedback is een cadeautje!
+
 Ik heb dit naar mijn mening wel gedaan, het enige punt dat ik zou veranderen is dat ik het makkelijker uit zou moeten leggen zodat ze het ook echt snappen.
 
 > Vragen hoe het met hun werk gaat, hoe het met studenten gaat.
+
 Ik heb dit voor de helft gedaan, ik heb tijdens de teamleads gevraagd hoe het ging met het werk wat ze aan het doen waren. Ik heb nooit gevraagd hoe het met de studenten zelf ging en dit zou ik moeten verbeteren.
 
 > Luisteren, samenvatten en doorvragen (LSD). Open vragen, reflectief
 luisteren, bevestigen, samenvatten, informatie geven (ORBSI)
-Ik
+
+Ik heb wel doorgevraagd of mensen snapte wat ik bedoelde maar ik heb niet ORBSI gewerkt.
 
 > Neem de tijd! Don’t rush it…
+
 Ik heb erg lang mijn tijd genomen met de mensen die ik hielp, hierdoor bleef ik wel lang hangen bij dezelfde mensen.
+
 > Maak een planning, hoeveel tijd is er, hoeveel studenten hebben jou nodig.
+
+Ik heb niet geplanned, ik ging naar school voor de teamlead en keek toen gewoon wie me nodig had.
+
 > Blijf positief! Geef complimenten!
+
+Ik heb voortdurend tegen de eerstejaars gezegd dat hun ontwerpen en websites goed waren. Dit ook omdat ze ook echt goed waren en meer leverde dan ik verwachtte. 
+
 > Artikelen, filmpjes, tutorials, docs, validator etc. delen om ervan te kunnen
 leren.
+
+Ik heb Visual Studio shortcuts aan eerstejaars geleerd, ik heb een inspect element tip gegeven om beter met display: flex te werken en ik heb iemand geleerd hoe je een soort hard refresh kan doen op chrome.
+
 > Reviews in duo’s (je mag je anders organiseren!)
-> Verkeerd bestaat niet, netter kan altijd.
-> Afstemmen aanwezigheid voor een goede verdeling van teamleads over
-jaar 1
+
+We deden teamlead meestal in kleine groepjes van 2 of 3 zodat de anderen konden helpen als je iets niet kon fixen
+
+> Afstemmen aanwezigheid voor een goede verdeling van teamleads over jaar 1
+
+Ik deed bijna altijd mijn teamlead op woensdag, ik heb het ook een paar keer op maandag gedaan maar merendeels woensdagen.
 
 ### Dont's
+
+> Geen tech-waterval! Probeer voorbeelden te geven met alledaagse dingen.
+
+Ik had er wel een beetje moeite mee soms dat ik te diep in op de code inging. Hierdoor zei ik dingen die duidelijk te moeilijk waren voor de eerstejaars en hierdoor hadden ze er soms vrij weinig aan.
+
+> Te laat komen! (09.00–09.30 inloop, 9.30 starten!)
+
+Ik heb vaak moeite met op tijd komen en kwam ook vaak een beetje te laat voor de teamleads.
+
+> Studenten niet in de rede vallen.
+
+Ik heb geluisterd naar wat de studenten te zeggen hadden en onderbrak ze niet
+
+> Niet afwachten (maar pro-actief handelen) maar ook niet te pushy zijn en
+studenten verstikken.
+
+Dit had ik wel beter kunnen doen. Ik wachtte meestal tot de eerstejaars naar mij toe kwamen met problemen, ik kwam niet vaak naar ze toe. Wel zat ik dichtbij ze of naast ze zodat ze makkelijk naar me toe konden komen.
+
+> Niet op 1 persoon focussen.
+Zoals eerder aangegeven zat ik lang bij dezelfde studenten, ik had er moeite mee om niet op dezelfde studenten te blijven focussen en kon daarom niet veel studenten helpen per dag.
+
+> Niet afdwalen (dus geen filosofie tijdens het programmeren)
+Ik heb naar mijn mening niet echt moeite gehad met afdwalen en bleef on topic.
+
+> Blijf bij de vraag, los niet meteen alles op (oh wacht ik zet al je tabs even
+recht en ik herschrijf je hele HTML even want dat is netter) Niets in code
+zetten wat niet bij de uitleg van hun vraag hoort.
+
+Ik had er wel moeite mee om niet alles meteen voor ze te doen. Ik moet meer helpen met woorden zodat ze zelf hun code kunnen verbeteren.
+
+> Jaag ze niet op!
+
+Ik heb mijn tijd genomen om de studenten te helpen en heb ze dus dezelfde tijd teruggegeven.
+> Laat je niet gebruiken om hun project te maken!
+
+Ik heb gewoon proberen te fixen wat hun niet lukte, ik heb niet hele projecten of meer dan nodig gedaan.
+
+> Kom niet ongeïnteresseerd over
+
+Ik kwam niet ongeïnteresseerd over en luisterde aandachtig naar vragen en ontwerpkeuzes.
