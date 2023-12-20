@@ -32,3 +32,29 @@ Ik heb de CSS van een groepje studenten bekeken en hier [issues](https://github.
 Ik heb een student vandaag geholpen die het niet lukte om haar afbeeldingen op te laden op haar website. Dit kwam doordat haar mappenstructuur niet klopte en ik heb dit samen met Ivar voor haar gefixt. Ook hebben we de [verwijzingen](https://github.com/pommelienn/the-client-website/blob/main/index.html#L145C13-L166) van de images gefixt. Hierna zag ze de images nog steeds niet goed op haar website, zelfs nadat ze haar pagina refreshde dus ik leerde haar dat je een hard refresh kan doen met `CTRL+SHIFT+R`. Hierna was het wel goed.
 
 Ik heb daarna een student geholpen met het maken van een [pop-up](https://github.com/Annevd/the-client-website#groot-scherm-popup) voor haar website. Ik heb de Javascript code voor haar geschreven. Ook heb ik de media query's geschreven zodat de pop-up werkt op alle [scherm formaten](https://github.com/Annevd/the-client-website#klein-scherm-popup).
+
+## Reflectie
+### Do's
+> Constructief feedback geven, niet afkraken maar opbouwend, bronnen
+aanreiken. Feedback is een cadeautje!
+Ik heb dit naar mijn mening wel gedaan, het enige punt dat ik zou veranderen is dat ik het makkelijker uit zou moeten leggen zodat ze het ook echt snappen.
+
+> Vragen hoe het met hun werk gaat, hoe het met studenten gaat.
+Ik heb dit voor de helft gedaan, ik heb tijdens de teamleads gevraagd hoe het ging met het werk wat ze aan het doen waren. Ik heb nooit gevraagd hoe het met de studenten zelf ging en dit zou ik moeten verbeteren.
+
+> Luisteren, samenvatten en doorvragen (LSD). Open vragen, reflectief
+luisteren, bevestigen, samenvatten, informatie geven (ORBSI)
+Ik
+
+> Neem de tijd! Don’t rush it…
+Ik heb erg lang mijn tijd genomen met de mensen die ik hielp, hierdoor bleef ik wel lang hangen bij dezelfde mensen.
+> Maak een planning, hoeveel tijd is er, hoeveel studenten hebben jou nodig.
+> Blijf positief! Geef complimenten!
+> Artikelen, filmpjes, tutorials, docs, validator etc. delen om ervan te kunnen
+leren.
+> Reviews in duo’s (je mag je anders organiseren!)
+> Verkeerd bestaat niet, netter kan altijd.
+> Afstemmen aanwezigheid voor een goede verdeling van teamleads over
+jaar 1
+
+### Dont's
